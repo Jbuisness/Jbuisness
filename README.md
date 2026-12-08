@@ -8,6 +8,8 @@ Sophomore at Rutgers Business School studying finance, focused on sales & tradin
 - **prediction-market-tracker** - snapshots Polymarket odds and flags the biggest movers
 - **fx-macro-monitor** - G10 FX dashboard built on ECB reference rates
 - **funding-rate-screener** - screens crypto perp funding rates for crowded positioning
+- **hormuz-ship-monitor** - live AIS vessel and tanker traffic through the Strait of Hormuz
+- **politician-flight-tracker** - watchlist tracker for public officials' aircraft using free ADS-B data
 
 ## Interests
 
